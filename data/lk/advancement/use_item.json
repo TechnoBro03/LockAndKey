@@ -1,0 +1,25 @@
+{
+  "criteria": {
+    "using": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "minecraft:flags": {
+            "is_sneaking": true
+          }
+        },
+        "item": {
+          "items": "minecraft:trial_key",
+          "predicates": {
+            "minecraft:custom_data": {
+              "lk": true
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "lk:internal/use_item"
+  }
+}

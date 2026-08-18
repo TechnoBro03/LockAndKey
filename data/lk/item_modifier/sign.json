@@ -1,0 +1,56 @@
+{
+  "function": "minecraft:filtered",
+  "item_filter": {
+    "items": "minecraft:trial_key",
+    "components": {
+      "minecraft:custom_data": {
+        "lk": true
+      }
+    }
+  },
+  "on_pass": {
+    "function": "minecraft:sequence",
+    "functions": [
+      {
+        "function": "minecraft:copy_custom_data",
+        "source": {
+          "type": "minecraft:storage",
+          "source": "lk:key"
+        },
+        "ops": [
+          {
+            "source": "s",
+            "target": "owner",
+            "op": "replace"
+          }
+        ]
+      },
+      {
+        "function": "minecraft:set_lore",
+        "entity": "this",
+        "mode": "replace_all",
+        "lore": [
+          {
+            "text": "Sneak + right-click to lock or unlock.",
+            "color": "gray",
+            "italic": false
+          },
+          {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "Owner: ",
+                "color": "dark_gray"
+              },
+              {
+                "selector": "@s",
+                "color": "gray"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

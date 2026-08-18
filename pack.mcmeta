@@ -1,0 +1,7 @@
+{
+  "pack": {
+    "description": "A datapack that locks doors and chests to a key",
+    "min_format": [ 107, 1 ],
+    "max_format": 108
+  }
+}

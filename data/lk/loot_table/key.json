@@ -1,0 +1,46 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:trial_key",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:custom_data": {
+                  "lk": true
+                },
+                "minecraft:item_name": {
+                  "text": "Lock Key",
+                  "color": "gold"
+                },
+                "minecraft:rarity": "uncommon",
+                "minecraft:consumable": {
+                  "consume_seconds": 3600.0,
+                  "animation": "none",
+                  "has_consume_particles": false
+                },
+                "minecraft:lore": [
+                  {
+                    "text": "Sneak + right-click to lock or unlock.",
+                    "color": "gray",
+                    "italic": false
+                  },
+                  {
+                    "text": "Owner: [None]",
+                    "color": "dark_gray",
+                    "italic": false
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
